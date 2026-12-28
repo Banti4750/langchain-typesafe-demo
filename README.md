@@ -54,7 +54,7 @@ One commit per step. Check out a commit to see the lesson up to that point.
 ```bash
 git checkout project/system-one-models
 uv sync
-cp .env.example .env   # set TYPESAFE_API_KEY, and OPENAI_API_KEY for 04–05
+cp .env.example .env   # set TYPESAFE_API_KEY and GROQ_API_KEY
 ollama pull tev1       # open-source Jev for 01
 uv run python 01_hello_jev.py
 ```
