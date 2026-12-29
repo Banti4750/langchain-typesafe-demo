@@ -11,7 +11,7 @@ from langchain_typesafe import Noul, TypeSafeClassifier
 load_dotenv()
 
 # Managed Jev:
-classifier = TypeSafeClassifier()
+# classifier = TypeSafeClassifier()
 
 # Local Jev on Ollama. Same class, same API.
 classifier = TypeSafeClassifier(
@@ -24,7 +24,7 @@ QUESTIONS = {
     "urgent": Noul(instructions="Does this message need attention right now?"),
 }
 
-STATE = "The deploy failed twice and customers are seeing 500s. Can someone look now?"
+STATE = "The deploy sucssed twice and customers are seeing sucess. Can someone look now?"
 
 start = time.perf_counter()
 response = classifier.invoke({"state": STATE, "questions": QUESTIONS})
